@@ -1,3 +1,5 @@
+# Re-licensing theia-ide/generator-theia-extension
+
 ## Motivation
 
 The Theia framework is an [Eclipse Foundation project](https://projects.eclipse.org/projects/ecd.theia). We believe that it would be beneficial to move, under the Eclipse Foundation, some of the peripheral repos that have grown under the `theia-ide` GH organization, that are related to Theia. Among these is `theia-ide/generator-theia-extension`:
