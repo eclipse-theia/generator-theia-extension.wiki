@@ -7,7 +7,7 @@ The Theia framework is an [Eclipse Foundation project](https://projects.eclipse.
 - GH link: https://github.com/theia-ide/generator-theia-extension
 - Clone: `$> git clone https://github.com/theia-ide/generator-theia-extension.git`
 
-License: Apache 2.0. Relicensing the repo to the EPL v2 will be necessary.
+License: Apache 2.0. Relicensing the repo to the same License as Eclipse Theia will be necessary.
 
 ## contributors
 
