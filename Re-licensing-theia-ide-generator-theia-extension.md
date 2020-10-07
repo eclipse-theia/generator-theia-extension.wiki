@@ -44,23 +44,30 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 Typefox:
 
 - Anton Kosiakov <anton.kosyakov@typefox.io>, Anton Kosyakov <anton.kosyakov@typefox.io>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=Anton+Kosiakov&type=commits)
 - Jan Koehnlein <jan.koehnlein@typefox.io>,JanKoehnlein <jan.koehnlein@typefox.io>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=Jan+Koehnlein&type=commits)
 - Sven Efftinge <sven.efftinge@typefox.io>
-- Akos Kitta <1405703+kittaakos@users.noreply.github.com>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=svenefftinge)
 
 Ericsson:
 
-- Marc Dumais <marcdumais-work@users.noreply.github.com>. Marc Dumais <marc.dumais@ericsson.com>
+- Marc Dumais <marcdumais-work@users.noreply.github.com>. Marc Dumais <marc.dumais@ericsson.com>. Note: these commits are only related to releases, not code contributions, except a single one.
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=marcdumais-work)
 - Vincent Fugnitto <vincent.fugnitto@ericsson.com>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=vincent.fugnitto&type=commits)
 - Simon Marchi <simon.marchi@ericsson.com>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/commit/f398b666babd10243d0d587753581f9a67d0a12f)
 
 Red Hat
 
 - Artem Zatsarynnyi <azatsary@redhat.com>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=azatsarynnyy)
 
 EclipseSource
 
 - Jonas Helming <jhelming@eclipsesource.com>
+  - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=jhelming&type=commits)
 
 ## Other individual contributors to seek permission from
 
