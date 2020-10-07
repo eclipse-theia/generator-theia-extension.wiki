@@ -41,7 +41,7 @@ As of 2020-10-05, this is what we get:
 
 We assume that the copyright of work done by people employed by TypeFox, Ericsson, Red Hat and EclipseSource is owned by the respective company. As copyright owners, these companies need to approve the re-licensing.
 
-Typefox:
+### Typefox:
 
 - Anton Kosiakov <anton.kosyakov@typefox.io>, Anton Kosyakov <anton.kosyakov@typefox.io>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=Anton+Kosiakov&type=commits)
@@ -50,7 +50,7 @@ Typefox:
 - Sven Efftinge <sven.efftinge@typefox.io>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=svenefftinge)
 
-Ericsson:
+### Ericsson:
 
 - Marc Dumais <marcdumais-work@users.noreply.github.com>. Marc Dumais <marc.dumais@ericsson.com>. Note: these commits are only related to releases, not code contributions, except a single one.
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=marcdumais-work)
@@ -59,12 +59,12 @@ Ericsson:
 - Simon Marchi <simon.marchi@ericsson.com>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commit/f398b666babd10243d0d587753581f9a67d0a12f)
 
-Red Hat
+### Red Hat
 
 - Artem Zatsarynnyi <azatsary@redhat.com>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=azatsarynnyy)
 
-EclipseSource
+### EclipseSource
 
 - Jonas Helming <jhelming@eclipsesource.com>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/search?q=jhelming&type=commits)
