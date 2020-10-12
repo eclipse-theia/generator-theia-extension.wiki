@@ -108,7 +108,6 @@ For others, we plan use email to reach-out to individual contributors, to ask fo
 Emails sent
 
 - **EclipseSource**: permission for all contribution made in its name
-- Florian Gareis <mail@zoker.me>
 - Nick Chen <nchen@salesforce.com>
 - Taras <lozuvatka@gmail.com>
 
@@ -118,13 +117,13 @@ Permission pending:
 - **TypeFox**: permission for all contribution made in its name
 - **Red Hat**: permission for all contribution made in its name
 - **Ericsson**: permission for all contribution made in its name
-- Florian Gareis <mail@zoker.me>
 - Nick Chen <nchen@salesforce.com>
 - Taras <lozuvatka@gmail.com>
 
 Permission obtained:
 
 - **EclipseSource**: permission for all contribution made in its name
+- Florian Gareis <mail@zoker.me>
 
 
 Permission denied:
