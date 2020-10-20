@@ -118,12 +118,12 @@ Permission pending:
 - **Red Hat**: permission for all contribution made in its name
 - **Ericsson**: permission for all contribution made in its name
 - Nick Chen <nchen@salesforce.com>
-- Taras <lozuvatka@gmail.com>
 
 Permission obtained:
 
 - **EclipseSource**: permission for all contribution made in its name
 - Florian Gareis <mail@zoker.me>
+- Taras <lozuvatka@gmail.com>
 
 
 Permission denied:
