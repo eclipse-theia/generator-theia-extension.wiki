@@ -64,6 +64,8 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 - Artem Zatsarynnyi <azatsary@redhat.com>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=azatsarynnyy)
 
+__update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above do not contain IP, and so do not require permission to re-license.__
+
 ### EclipseSource
 
 - Jonas Helming <jhelming@eclipsesource.com>
@@ -101,7 +103,7 @@ Information about those contributors: Name, email used to contribute, GH profile
 
 ## Obtaining permission to re-license contributions
 
-For contributions in the name of Ericsson, TypeFox, EclipseSource and Red Hat, we will try to get blanket approval from the proper authorities within these companies.
+For contributions in the name of Ericsson, TypeFox, EclipseSource ~~and Red Hat~~, we will try to get blanket approval from the proper authorities within these companies.
 
 For others, we plan use email to reach-out to individual contributors, to ask for permission to re-license their work. They can then accept or decline by replying to the email. If there are some that decline, we will need to remove/replace their contributions.
 
@@ -114,9 +116,8 @@ Emails sent
 
 Permission pending:
 
-- **TypeFox**: permission for all contribution made in its name
-- **Red Hat**: permission for all contribution made in its name
-- **Ericsson**: permission for all contribution made in its name
+- **Red Hat**: ~~permission for all contribution made in its name~~
+  - update: no permission required, see above.
 
 Permission obtained:
 
@@ -124,8 +125,13 @@ Permission obtained:
 - Florian Gareis <mail@zoker.me>
 - Taras <lozuvatka@gmail.com>
 - Nick Chen <nchen@salesforce.com>
+- **TypeFox**: permission for all contribution made in its name
+- **Ericsson**: permission for all contribution made in its name
 
 
 Permission denied:
 
-- none yet
+- none
+
+
+Status: all done!
