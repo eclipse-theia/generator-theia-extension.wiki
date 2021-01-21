@@ -64,7 +64,9 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 - Artem Zatsarynnyi <azatsary@redhat.com>
   - [see contributions](https://github.com/theia-ide/generator-theia-extension/commits?author=azatsarynnyy)
 
-__update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above do not contain IP, and so do not require permission to re-license.__
+~~update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above do not contain IP, and so do not require permission to re-license.~~
+
+__update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon__
 
 ### EclipseSource
 
@@ -117,7 +119,8 @@ Emails sent
 Permission pending:
 
 - **Red Hat**: ~~permission for all contribution made in its name~~
-  - update: no permission required, see above.
+  - ~~update: no permission required, see above.~~
+  - alternatively we may remove Red Hat's commits
 
 Permission obtained:
 
@@ -134,4 +137,4 @@ Permission denied:
 - none
 
 
-Status: all done!
+Status: ~~all done!~~ Pending
