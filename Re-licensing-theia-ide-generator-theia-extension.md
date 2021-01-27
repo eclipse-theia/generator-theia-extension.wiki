@@ -66,7 +66,9 @@ We assume that the copyright of work done by people employed by TypeFox, Ericsso
 
 ~~update: it has been determined, after discussion with Richard Fontana (Red Hat lawyer), that their contributions above do not contain IP, and so do not require permission to re-license.~~
 
-__update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon__
+~~update: the latest status is that we still require re-licensing permission for Red Hat's contributions. We are considering removing them if we can't get permission soon~~
+
+__Final update: re-licensing permission for Red Hat contributions has been obtained__
 
 ### EclipseSource
 
@@ -118,9 +120,8 @@ Emails sent
 
 Permission pending:
 
-- **Red Hat**: ~~permission for all contribution made in its name~~
-  - ~~update: no permission required, see above.~~
-  - alternatively we may remove Red Hat's commits
+- none
+
 
 Permission obtained:
 
@@ -130,6 +131,7 @@ Permission obtained:
 - Nick Chen <nchen@salesforce.com>
 - **TypeFox**: permission for all contribution made in its name
 - **Ericsson**: permission for all contribution made in its name
+- **Red Hat**: permission for all contribution made in its name
 
 
 Permission denied:
@@ -137,4 +139,4 @@ Permission denied:
 - none
 
 
-Status: ~~all done!~~ Pending
+Status: ~~all done!~~ ~~Pending~~ __Done__
